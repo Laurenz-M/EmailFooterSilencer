@@ -1,0 +1,26 @@
+.jtm-hidden {
+    display: none !important;
+}
+
+/* The Safety/Toggle Button */
+.jtm-toggle-btn {
+    display: block;
+    width: 100%;
+    margin: 15px 0;
+    padding: 8px;
+    background-color: #f8f9fa; /* Gmail grey */
+    color: #5f6368;
+    text-align: center;
+    border: 1px dashed #dadce0;
+    cursor: pointer;
+    font-size: 12px;
+    border-radius: 4px;
+    user-select: none;
+    font-family: Roboto, RobotoDraft, Helvetica, Arial, sans-serif;
+}
+
+.jtm-toggle-btn:hover {
+    background-color: #f1f3f4;
+    color: #202124;
+    border-color: #c0c2c5;
+}
